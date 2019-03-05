@@ -38,4 +38,9 @@ This is to prevent calls from unknown or invalid external IP addresses.
 
 **How to install**  --> [Tibco Install Plugins](https://docs.tibco.com/pub/bwpdk/6.0.0/doc/html/GUID-0FB70A84-DBF6-4EE6-A6C8-28AC5E4FF1FF.html)
 
+**NOTES**
+
+There are 2 versions, one is for Tibco Cloud Edition and th other is for Tibco Business Works no Cloud.
+
+If have any issues,copy *.jar commons files into C:\<your Tibco Home>\tibcojre64\1.8.0\lib\ext
 
