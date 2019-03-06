@@ -40,7 +40,6 @@ This is to prevent calls from unknown or invalid external IP addresses.
 
 **NOTES**
 
-There are 2 versions, one is for Tibco Cloud Edition and th other is for Tibco Business Works no Cloud.
 
 If have any issues,copy *.jar commons files into C:\<your Tibco Home>\tibcojre64\1.8.0\lib\ext
 
